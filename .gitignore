@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.pdf
+*.xlsx
+*.csv
+*.docx
+*.zip
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+private/
